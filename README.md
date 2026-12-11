@@ -23,7 +23,7 @@ Arguments:
   url                            URL to process (default: "http://localhost:3000")
 
 Options:
-  -w, --width <width>            Width of the output (default: 1280)
+  -w, --width <width>            Width of the output (default: 1920)
   -h, --height <height>          Height of the output, -1 defaults to 16 by 9 ratio of width (default: -1)
   -o, --output-dir <output-dir>  Output directory (default: "slides")
   --help                         display help for command
